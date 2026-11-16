@@ -36,7 +36,8 @@
           "tr": "Üye Girişi",
           "en": "Login",
           "ar": "تسجيل الدخول"
-        }
+        },
+        "hataBildir": "https://webyapar.com/api/portal/tema-hata.js"
       },
       "version": "1.0.0",
       "icon": "info",
@@ -1453,18 +1454,10 @@
       "index": 11
     },
     {
-      "name": {
-        "tr": "Menü 10 — Şeffaf overlay",
-        "en": "Menu 10 — Transparent overlay",
-        "ar": "القائمة 10 — شفافة فوق الهيرو"
-      },
-      "description": {
-        "tr": "Hero'nun üstüne binen şeffaf menü (position:absolute): başlangıçta şeffaf zemin + açık yazı (menutextOverlay) ve altında ince koyu gradient scrim; kaydırınca 300 ms'de katı zemine (menubg/menutext) geçer ve sabitlenir. Sayfada hero yoksa (#content ilk çocuğu data-mx-hero / *-hero değilse) baştan katı ve akışta. Mobil: tam ekran panel. desing.stil: sade | cta-butonlu (sağda vurgulu düğme). Dil seçici {{langbar}}. Üç dil + RTL.",
-        "en": "Transparent menu overlaid on the hero (position:absolute): transparent background + light text (menutextOverlay) with a thin dark gradient scrim underneath; on scroll it switches to a solid background (menubg/menutext) in 300 ms and sticks. Without a hero on the page (#content first child lacks data-mx-hero / *-hero) it starts solid and in flow. Mobile: full-screen panel. desing.stil: sade | cta-butonlu (accent button on the end side). Language switcher {{langbar}}. Three languages + RTL.",
-        "ar": "قائمة شفافة فوق الهيرو (position:absolute): خلفية شفافة ونص فاتح (menutextOverlay) مع تدرّج داكن رفيع أسفلها؛ عند التمرير تتحوّل خلال 300 ms إلى خلفية صلبة (menubg/menutext) وتثبت. إن لم توجد وحدة هيرو في الصفحة (أول عنصر في #content بلا data-mx-hero / *-hero) تبدأ صلبة وضمن التدفق. الجوال: لوحة بملء الشاشة. desing.stil: sade | cta-butonlu (زر بارز في جهة النهاية). محدد اللغة {{langbar}}. ثلاث لغات + RTL."
-      },
+      "name": "Üst Nokta — küçük harfli minimal menü, nokta işaret",
+      "description": "Bol boşluklu sade çubuk: küçük logo, küçük harfli menü; üzerine gelinen ve etkin öğenin altında vurgu renginde küçük bir nokta belirir; düğme yalnız altı çizili yazı. Dar ekranda açılır liste. Neredeyse görünmez başlık: kutu, hap ya da dolgu yok — fotoğrafa/ürüne alan bırakan en sade düzen. Sayfalar site sayfalarından, dil seçici {{langbar}}, logo {{logo}}. Mobil menü erişilebilir (aria-expanded, Esc, odak). Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
       "version": "1.0.0",
-      "icon": "layers",
+      "icon": "more_horiz",
       "category": "menu",
       "tags": [
         "menu",
@@ -1476,49 +1469,63 @@
         "ar"
       ],
       "desing": {
+        "max": "1200px",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "cta_url": "teklif-al",
         "stil": "cta-butonlu",
         "logo": "{{logo}}",
         "logo_acik": "logo-acik.svg",
         "logo_h": "44px",
-        "max": "1200px",
         "showlang": true,
         "menubg": "var(--mx-site-bg, #ffffff)",
         "menutext": "var(--mx-site-text, #1b1b1b)",
         "menutextOverlay": "#ffffff",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "border": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 14%, transparent)",
         "cta": {
           "tr": "Deneme dersi",
           "en": "Trial lesson",
           "ar": "حصة تجريبية"
         },
-        "cta_url": "teklif-al"
+        "bosluk": "0px",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "cta_ad": "",
+        "tel": "",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "logoH": "36px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [],
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "data",
+        "alanlar": {
+          "name": "ek bağlantı adı (dil sözlüğü)",
+          "url": "iç yol ya da dış adres (dış adres yeni sekmede)"
+        }
       },
       "id": "yxs0fz",
-      "path": "menu-10",
+      "path": "ust-nokta",
       "local": "header",
       "index": 12
     },
     {
-      "name": {
-        "tr": "Hero 5 — Tam ekran parallax / video",
-        "en": "Hero 5 — Full-screen parallax / video",
-        "ar": "هيرو 5 — شاشة كاملة بارالاكس / فيديو"
-      },
-      "description": {
-        "tr": "Tam ekran hero: arka plan görseli (desing.img) ya da sessiz döngü video (desing.video + zorunlu poster; reduced-motion'da yalnız poster). Üstte koyu→şeffaf gradient scrim (overlay/overlayText çifti), hafif parallax (JS, reduced-motion'da kapalı), aşağı kaydır oku. desing.stil: ortali | sol | alt-serit (metin alt şeritte yarı saydam kart). Yükseklik desing.yukseklik (vh, min 480px). Üç dil + RTL.",
-        "en": "Full-screen hero: background image (desing.img) or muted looping video (desing.video + required poster; poster only under reduced-motion). Dark→transparent gradient scrim on top (overlay/overlayText pair), light parallax (JS, off under reduced-motion), scroll-down arrow. desing.stil: ortali | sol | alt-serit (text in a translucent bottom strip card). Height desing.yukseklik (vh, min 480px). Three languages + RTL.",
-        "ar": "هيرو بملء الشاشة: صورة خلفية (desing.img) أو فيديو صامت متكرر (desing.video مع poster إلزامي؛ عند تقليل الحركة يظهر الـ poster فقط). تدرّج داكن→شفاف فوق الصورة (زوج overlay/overlayText)، بارالاكس خفيف (JS، يتوقف عند تقليل الحركة)، سهم التمرير للأسفل. desing.stil: ortali | sol | alt-serit (النص في شريط سفلي شبه شفاف). الارتفاع desing.yukseklik (vh، الحد الأدنى 480px). ثلاث لغات + RTL."
-      },
+      "name": "Açılış Video Pencere — metin yanında yuvarlak köşeli video penceresi",
+      "description": "Bir yanda üst etiket, h1, metin, düğmeler ve madde satırı; diğer yanda yuvarlak köşeli 4:5 pencere: video + poster verilirse sessiz döngü video ve oynat/durdur düğmesi, yoksa görsel; pencerenin altına rozet kartı biner. hero-5 videoyu tüm zemine yayar ve metni üstüne koyar; bu modül videoyu bir pencereye alır, metin kendi zemininde tam kontrastla okunur. Başlık h1, ilk görsel eager. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık yoksa blok basılmaz.",
       "version": "1.0.0",
-      "icon": "fullscreen",
+      "icon": "featured_video",
       "category": "hero",
       "tags": [
         "hero",
@@ -1529,19 +1536,25 @@
         "ar"
       ],
       "desing": {
-        "stil": "sol",
-        "hiza": "orta",
-        "yukseklik": 82,
         "max": "1200px",
         "img": "spor-havuz.webp",
         "video": "",
         "poster": "",
         "alt": "Dalga Yüzme",
-        "overlay": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 28%, #0b1220)",
-        "overlayText": "#ffffff",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "bg": "var(--mx-site-bg, #ffffff)",
+        "metin": {
+          "tr": "Dalga Yüzme; çocuk ve yetişkin grupları, birebir ders ve cankurtaran gözetimiyle çalışan kurgusal bir yüzme okulu demosudur. İlk ders denemedir.",
+          "en": "Dalga Yüzme is a fictional swim school demo with kids' and adult groups, one-to-one lessons and lifeguard supervision. The first lesson is a trial.",
+          "ar": "دالغا للسباحة عرض تجريبي افتراضي لمدرسة سباحة بمجموعات للأطفال والكبار ودروس فردية وإشراف منقذ. الحصة الأولى تجريبية."
+        },
+        "cta2_url": "teklif-al",
+        "stil": "sol",
+        "hiza": "orta",
+        "yukseklik": 82,
+        "overlay": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 28%, #0b1220)",
+        "overlayText": "#ffffff",
         "radius": "16px",
         "eyebrow": {
           "tr": "Yüzme okulu",
@@ -1552,11 +1565,6 @@
           "tr": "Suya sakin bir başlangıç",
           "en": "A calm start in the water",
           "ar": "بداية هادئة في الماء"
-        },
-        "metin": {
-          "tr": "Dalga Yüzme; çocuk ve yetişkin grupları, birebir ders ve cankurtaran gözetimiyle çalışan kurgusal bir yüzme okulu demosudur. İlk ders denemedir.",
-          "en": "Dalga Yüzme is a fictional swim school demo with kids' and adult groups, one-to-one lessons and lifeguard supervision. The first lesson is a trial.",
-          "ar": "دالغا للسباحة عرض تجريبي افتراضي لمدرسة سباحة بمجموعات للأطفال والكبار ودروس فردية وإشراف منقذ. الحصة الأولى تجريبية."
         },
         "cta1": {
           "tr": "Ders grupları",
@@ -1569,27 +1577,61 @@
           "en": "Book a trial lesson",
           "ar": "احجز حصة تجريبية"
         },
-        "cta2_url": "teklif-al",
         "scroll_label": {
           "tr": "Aşağı kaydır",
           "en": "Scroll down",
           "ar": "انزل للأسفل"
-        }
+        },
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "img2": "",
+        "cta_ad": "",
+        "cta_url": "",
+        "cta2_ad": "",
+        "rozet_ikon": "",
+        "rozet_deger": "",
+        "rozet_metin": "",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "ortu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 22%, #0b1220)",
+        "ortuText": "#ffffff",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [],
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "desing/data",
+        "alanlar": {
+          "ikon": "madde ikonu (Material Symbols)",
+          "deger": "sayı/değer (ör. 1.200+, dil sözlüğü olabilir)",
+          "metin": "madde metni (dil sözlüğü)",
+          "img": "madde görseli (mozaik yerleşimlerde)",
+          "url": "madde bağlantısı"
+        }
       },
       "id": "fzqh9a",
-      "path": "hero-5",
+      "path": "acilis-video-pencere",
       "local": "body",
       "index": 13
     },
     {
-      "name": "Sayaç Şeridi (Stats 2)",
-      "description": "Tam genişlik renkli şerit (bgcolor/textcolor ÇİFT token), 3–5 sayaç: sayılar görünürken yukarı sayar (IntersectionObserver; reduced-motion ya da JS yoksa son değer doğrudan), önek/sonek (+, %, ₺), kısa açıklama, isteğe bağlı CSS desen (noktalar | cizgiler | yok). Sayı biçimi dile göre (Arapçada Latin hane). desing.stil: serit | kartli | ayrik-cizgili. Veri: data[] = [{deger, onek, sonek, ondalik?, etiket{tr,en,ar}, aciklama{}, ikon?}]. Koyu mod paletten; RTL mantıksal CSS.",
+      "name": {
+        "tr": "İstatistik 3 — Bölünmüş anahtar rakamlar",
+        "en": "Stats 3 — Split key figures"
+      },
+      "description": {
+        "tr": "Editoryal bölünmüş yerleşim: solda başlık + açıklama + isteğe bağlı bağlantı, sağda ince ayraçlı 2×2 (ya da daha fazla) büyük tipografik rakam ızgarası. Sayaç animasyonu yok; rakamlar metin (önek/birim serbest). <dl> semantiği.",
+        "en": "Editorial split layout: heading + description + optional link on the left, a hairline-divided grid of large typographic figures on the right. No counter animation; figures are text. <dl> semantics."
+      },
       "version": "1.0.0",
       "icon": "insights",
       "category": "stats",
@@ -1602,15 +1644,7 @@
         "ar"
       ],
       "desing": {
-        "stil": "serit",
-        "desen": "cizgiler",
         "max": "1200px",
-        "bgcolor": "var(--mx-site-primary, #2563eb)",
-        "textcolor": "var(--mx-site-primary-contrast, #ffffff)",
-        "mutedcolor": "color-mix(in srgb, var(--mx-site-primary-contrast, #ffffff) 90%, var(--mx-site-primary, #2563eb))",
-        "bordercolor": "color-mix(in srgb, var(--mx-site-primary-contrast, #ffffff) 26%, transparent)",
-        "radius": "16px",
-        "sure": 1000,
         "title": {
           "tr": "Okulumuz rakamlarla",
           "en": "Our school in numbers",
@@ -1620,64 +1654,65 @@
           "tr": "Kurgusal demo verileri.",
           "en": "Fictional demo figures.",
           "ar": "بيانات تجريبية افتراضية."
-        }
+        },
+        "eyebrow": {
+          "tr": "Rakamlarla",
+          "en": "In numbers"
+        },
+        "linkText": {
+          "tr": "Daha fazla bilgi",
+          "en": "Learn more"
+        },
+        "linkUrl": ""
       },
       "data": [
         {
-          "deger": 8,
-          "sonek": "",
-          "ikon": "groups",
+          "deger": "8",
           "etiket": {
             "tr": "Eğitmen",
             "en": "Instructors",
             "ar": "مدرّب"
           },
-          "aciklama": {
+          "not": {
             "tr": "Kurgusal demo değeri",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
           }
         },
         {
-          "deger": 6,
-          "sonek": "",
-          "ikon": "pool",
+          "deger": "6",
           "etiket": {
             "tr": "Kulvar",
             "en": "Lanes",
             "ar": "مسار"
           },
-          "aciklama": {
+          "not": {
             "tr": "Kurgusal demo değeri",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
           }
         },
         {
-          "deger": 24,
-          "sonek": "",
-          "ikon": "event_repeat",
+          "deger": "24",
           "etiket": {
             "tr": "Haftalık grup",
             "en": "Weekly groups",
             "ar": "مجموعة أسبوعية"
           },
-          "aciklama": {
+          "not": {
             "tr": "Kurgusal demo değeri",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
           }
         },
         {
-          "deger": 45,
-          "sonek": "",
-          "ikon": "timer",
+          "deger": "45",
           "etiket": {
             "tr": "Dakika ders süresi",
             "en": "Minutes per lesson",
             "ar": "دقيقة لكل حصة"
           },
-          "aciklama": {
+          "not": {
             "tr": "Kurgusal demo değeri",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
@@ -1687,18 +1722,18 @@
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "desing/data (render zamanı)"
       },
       "id": "2csam0",
-      "path": "stats-2",
+      "path": "stats-3",
       "local": "body",
       "index": 14
     },
     {
-      "name": "Kurumsal Değerler 1",
+      "name": "Değer Kayan Başlık — akan başlık bandı + açıklama ızgarası",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface-2, #ececea)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -1719,7 +1754,22 @@
           "tr": "Çocuk, yetişkin ve özel ders; seviyeye göre gruplar.",
           "en": "Kids, adults and private lessons; groups by level.",
           "ar": "أطفال وكبار ودروس خاصة؛ مجموعات حسب المستوى."
-        }
+        },
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [
         {
@@ -1802,27 +1852,38 @@
         }
       ],
       "category": "values",
-      "description": "Kurumsal değer kartları (MLA tarzı dört sütun). Rakam yok; ikon, başlık ve kısa açıklama. Animasyon, mobil tek sütun ve prefers-reduced-motion destekler.",
+      "description": "Üstte değer başlıkları dev yazıyla sonsuz akan bir bant (ikon ayraçlı, RTL'de ters yön, hover'da durur); altında başlık + açıklama ızgarası. Hareketli tipografik bant ile ızgarayı birleştirir: dikkat çekici giriş + okunur ayrıntı. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
       "version": "1.0.0",
-      "icon": "diamond",
+      "icon": "swap_horiz",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "data",
+        "alanlar": {
+          "ikon": "Material Symbols adı",
+          "baslik": "dil sözlüğü (zorunlu)",
+          "metin": "dil sözlüğü",
+          "etiket": "dil sözlüğü (küçük üst etiket)",
+          "img": "görsel yolu (destekleyen yerleşimde)",
+          "url": "iç/dış bağlantı (kartın tamamı tıklanır)"
+        }
       },
       "id": "o74ph6",
-      "path": "values-1",
+      "path": "deger-kayan-baslik",
       "local": "body",
       "index": 15
     },
     {
-      "name": "Zaman Çizelgesi 1",
+      "name": "Zaman İçindekiler — noktalı çizgiyle hizalanan yıl · olay satırları",
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
-        "accent": "var(--mx-site-primary, #2563eb)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "badge": {
           "tr": "Nasıl ilerliyoruz?",
@@ -1839,9 +1900,20 @@
           "en": "From the trial lesson to moving up a level.",
           "ar": "من الحصة التجريبية إلى الانتقال للمستوى التالي."
         },
-        "accentText": "#ffffff",
-        "cardbg": "var(--mx-site-surface, #ffffff)",
-        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)"
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [
         {
@@ -1898,34 +1970,34 @@
         }
       ],
       "category": "timeline",
-      "description": "Zaman çizelgesi modülü. Kurumsal tarihçe, süreç adımları veya yol haritasını dikey çizgi + yıl rozetiyle listeler. Çok dilli başlık/metin ve animasyonlu giriş içerir.",
+      "description": "Yanda yapışkan başlık; ana sütunda kitap içindekiler sayfası gibi satırlar: yıl, noktalı kılavuz çizgisi, olay başlığı; açıklama satırın altında girintili. Zamanı bir dizin gibi okutur (nokta kılavuzlu hizalama, serif rakam); çizgi/nokta/kart yok, yoğun ve sakin. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
       "version": "1.0.0",
-      "icon": "timeline",
+      "icon": "toc",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "data",
+        "alanlar": {
+          "etiket": "yıl / tarih / dönem (dil sözlüğü ya da düz metin)",
+          "baslik": "dil sözlüğü (zorunlu)",
+          "metin": "dil sözlüğü",
+          "ikon": "Material Symbols adı",
+          "img": "görsel yolu (destekleyen yerleşimde)",
+          "url": "iç/dış bağlantı"
+        }
       },
       "id": "fi30gq",
-      "path": "timeline-1",
+      "path": "zaman-icindekiler",
       "local": "body",
       "index": 16
     },
     {
-      "name": "Ekip 1",
+      "name": {
+        "tr": "Ekip 3 — Liste satırları",
+        "en": "Team 3 — List rows"
+      },
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "cardbg": "var(--mx-site-surface, #ffffff)",
-        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
-        "titlecolor": "var(--mx-site-text, #1b1b1b)",
-        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "badge": {
-          "tr": "Eğitmenlerimiz",
-          "en": "Our instructors",
-          "ar": "مدرّبونا"
-        },
         "title": {
           "tr": "Sizi havuzda karşılayanlar",
           "en": "Who you will meet at the pool",
@@ -1936,13 +2008,25 @@
           "en": "Fictional demo profiles.",
           "ar": "ملفات تجريبية افتراضية."
         },
-        "accentText": "#ffffff",
-        "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)"
+        "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "eyebrow": {
+          "tr": "Eğitmenlerimiz",
+          "en": "Our instructors",
+          "ar": "مدرّبونا"
+        },
+        "epostaLabel": {
+          "tr": "E-posta",
+          "en": "Email"
+        },
+        "listeLabel": {
+          "tr": "Ekip üyeleri",
+          "en": "Team members"
+        }
       },
       "data": [
         {
-          "name": "Deniz L.",
-          "role": {
+          "ad": "Deniz L.",
+          "unvan": {
             "tr": "Baş antrenör",
             "en": "Head coach",
             "ar": "المدرب الرئيسي"
@@ -1951,12 +2035,11 @@
             "tr": "Çocuk ve yetişkin gruplarında 12 yıl.",
             "en": "12 years with kids' and adult groups.",
             "ar": "12 عامًا مع مجموعات الأطفال والكبار."
-          },
-          "img": ""
+          }
         },
         {
-          "name": "Uğur B.",
-          "role": {
+          "ad": "Uğur B.",
+          "unvan": {
             "tr": "Havuz teknisyeni",
             "en": "Pool technician",
             "ar": "فني المسبح"
@@ -1965,12 +2048,11 @@
             "tr": "Su kalitesi ve havuz bakımında 9 yıl.",
             "en": "9 years in water quality and pool care.",
             "ar": "9 سنوات في جودة المياه وصيانة المسبح."
-          },
-          "img": ""
+          }
         },
         {
-          "name": "Aslı T.",
-          "role": {
+          "ad": "Aslı T.",
+          "unvan": {
             "tr": "Cankurtaran",
             "en": "Lifeguard",
             "ar": "منقذة"
@@ -1979,34 +2061,38 @@
             "tr": "Havuz güvenliği ve ilk yardımda 6 yıl.",
             "en": "6 years in pool safety and first aid.",
             "ar": "6 سنوات في أمان المسبح والإسعافات الأولية."
-          },
-          "img": ""
+          }
         }
       ],
       "category": "team",
-      "description": "Ekip üyeleri modülü. Fotoğraf, isim, unvan ve kısa biyografiyi responsive kart grid'inde gösterir. Fotoğraf yoksa ikon fallback, çok dilli unvan/biyografi ve animasyonlu giriş içerir.",
+      "description": {
+        "tr": "Rehber tarzı ekip listesi: her kişi bir satır — küçük yuvarlak fotoğraf (yoksa baş harfler), ad, unvan, kısa tanıtım ve e-posta/profil bağlantıları. İnce ayraçlı satırlar; dar ekranda yığılır.",
+        "en": "Directory-style team list: one row per person — small round photo (initials fallback), name, role, short bio and email/profile links. Hairline-divided rows; stacks on narrow screens."
+      },
       "version": "1.0.0",
       "icon": "groups",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "desing/data (render zamanı)"
       },
       "id": "ec5h2j",
-      "path": "team-1",
+      "path": "team-3",
       "local": "body",
       "index": 17
     },
     {
-      "name": "Müşteri Yorumları 1",
+      "name": "Yorum Çizgili Bant — vurgu zeminde çizgiyle ayrılmış sütunlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-primary, #2563eb)",
+        "accent": "var(--mx-site-primary-contrast, #ffffff)",
+        "accentText": "var(--mx-site-primary, #2563eb)",
+        "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
-        "accent": "var(--mx-site-primary, #2563eb)",
         "starcolor": "#f59e0b",
         "badge": {
           "tr": "Yorumlar",
@@ -2023,8 +2109,21 @@
           "en": "Fictional demo reviews.",
           "ar": "تقييمات تجريبية افتراضية."
         },
-        "accentText": "#ffffff",
-        "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)"
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "bg": "var(--mx-site-primary, #2563eb)",
+        "text": "var(--mx-site-primary-contrast, #ffffff)",
+        "muted": "color-mix(in srgb, var(--mx-site-primary-contrast, #ffffff) 92%, var(--mx-site-primary, #2563eb))",
+        "kartBg": "color-mix(in srgb, var(--mx-site-primary-contrast, #ffffff) 10%, transparent)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-primary-contrast, #ffffff) 28%, transparent)",
+        "accentInk": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguText": "var(--mx-site-primary, #2563eb)",
+        "yildiz": "var(--mx-site-primary-contrast, #ffffff)",
+        "color": "var(--mx-site-primary-contrast, #ffffff)"
       },
       "data": [
         {
@@ -2074,16 +2173,28 @@
         }
       ],
       "category": "testimonial",
-      "description": "Manuel müşteri yorumu kartları modülü. İsim, unvan, yıldız puanı ve yorum metnini responsive grid'de gösterir; fotoğraf yoksa baş harf avatarı kullanılır. Google'a bağımlı olmayan referans/yorum vitrini için kullanılır (otomatik çekim için google-yorumlar modülü).",
+      "description": "Marka renginde tam genişlik bant: yorumlar ince dikey çizgilerle ayrılmış ortalı sütunlar; puan, alıntı ve küçük avatarlı imza. Sayfayı bölen renkli şerit olarak çalışır (kart yok, ayırıcı çizgi); kısa yorumlar için kompakt sosyal kanıt. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
       "version": "1.0.0",
-      "icon": "format_quote",
+      "icon": "view_column",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "data",
+        "alanlar": {
+          "metin": "yorum metni — dil sözlüğü (zorunlu)",
+          "ad": "yorumu yapanın adı",
+          "unvan": "görev / unvan (dil sözlüğü)",
+          "firma": "firma adı",
+          "puan": "1–5 yıldız (0/boş → yıldız yok)",
+          "img": "avatar / portre görseli",
+          "logo": "firma logosu (destekleyen yerleşimde)",
+          "baslik": "yorum başlığı (destekleyen yerleşimde)",
+          "tarih": "tarih metni",
+          "kaynak": "kaynak (Google, Instagram …)"
+        }
       },
       "id": "33r7rl",
-      "path": "testimonial-1",
+      "path": "yorum-cizgili-bant",
       "local": "body",
       "index": 18
     },
@@ -2204,18 +2315,10 @@
       "index": 19
     },
     {
-      "name": {
-        "tr": "Referans Logo Bandı",
-        "en": "Client Logo Strip",
-        "ar": "شريط شعارات العملاء"
-      },
-      "description": {
-        "tr": "Referans/partner logoları: gri tonlu, sonsuz yatay kayan bant (CSS keyframes, iki kopya; hover'da durur ve renklenir; reduced-motion'da statik ızgara). İsteğe bağlı başlık satırı. Görseli olmayan satırda metin rozeti. Üç varyant (desing.stil): kayan · izgara · cerceveli-kartlar. data[] = {name, img, url}. Üç dil, RTL, koyu mod token'larla.",
-        "en": "Client/partner logos: greyscale, infinite horizontal marquee (CSS keyframes, two copies; pauses and colors on hover; static grid under reduced-motion). Optional heading row. Rows without an image get a text badge. Three variants (desing.stil): kayan · izgara · cerceveli-kartlar. data[] = {name, img, url}. Three languages, RTL, dark mode via tokens.",
-        "ar": "شعارات العملاء/الشركاء: رمادية، شريط أفقي لا نهائي (CSS، نسختان؛ يتوقف ويتلوّن عند التمرير؛ شبكة ثابتة عند تقليل الحركة). صف عنوان اختياري. ثلاثة أنماط، ثلاث لغات، RTL، وضع داكن."
-      },
+      "name": "Referans Çevir Kart — önde logo, arkada iş özeti",
+      "description": "Kartın önünde logo ya da yazı logosu, dokununca/Enter ile (masaüstünde üzerine gelince) döner: arkada sektör, yıl ve kısa iş özeti, varsa bağlantı. Logonun arkasındaki işi tek dokunuşla açar (3B çevirme); duvar sade kalır, ayrıntı isteyene görünür. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
       "version": "1.0.0",
-      "icon": "handshake",
+      "icon": "flip",
       "category": "referans",
       "tags": [
         "referans",
@@ -2227,16 +2330,16 @@
       ],
       "desing": {
         "max": "1200px",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "stil": "izgara",
         "speed": 32,
         "logoH": "48px",
         "grayscale": true,
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "textcolor": "var(--mx-site-text, #1b1b1b)",
         "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 70%, var(--mx-site-bg, #ffffff))",
         "surface": "var(--mx-site-surface, #f6f6f4)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 14%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
         "radius": "8px",
         "showTitle": true,
         "title": {
@@ -2253,7 +2356,24 @@
           "tr": "Referans logoları",
           "en": "Client logos",
           "ar": "شعارات العملاء"
-        }
+        },
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "sayi": "",
+        "sayiEtiket": "",
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [
         {
@@ -2278,29 +2398,29 @@
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "data",
+        "alanlar": {
+          "ad": "marka / kurum adı (dil sözlüğü ya da düz metin; logo alt yazısı)",
+          "img": "logo görseli yolu (boşsa yazı logosu)",
+          "url": "iç/dış bağlantı (dış → yeni sekme)",
+          "sektor": "dil sözlüğü (sektör / iş alanı)",
+          "metin": "dil sözlüğü (kısa görüş / iş özeti)",
+          "kisi": "dil sözlüğü (görüş sahibi)",
+          "yil": "birlikte çalışma yılı (düz metin)"
+        }
       },
       "id": "mxx511",
-      "path": "logo-bandi",
+      "path": "referans-cevir-kart",
       "local": "body",
       "index": 20
     },
     {
-      "name": "SSS Akordeon 1",
+      "name": {
+        "tr": "SSS 2 — İki sütun (yapışkan giriş + açılır liste)",
+        "en": "FAQ 2 — Two columns (sticky intro + disclosure list)"
+      },
       "desing": {
         "max": "900px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "cardbg": "var(--mx-site-surface, #ffffff)",
-        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
-        "titlecolor": "var(--mx-site-text, #1b1b1b)",
-        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "badge": {
-          "tr": "SSS",
-          "en": "FAQ",
-          "ar": "الأسئلة الشائعة"
-        },
         "title": {
           "tr": "Sıkça sorulan sorular",
           "en": "Frequently asked questions",
@@ -2311,20 +2431,21 @@
           "en": "Common questions and short answers.",
           "ar": "أسئلة متكررة وإجابات موجزة."
         },
-        "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)"
+        "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "eyebrow": {
+          "tr": "SSS",
+          "en": "FAQ",
+          "ar": "الأسئلة الشائعة"
+        },
+        "ctaText": {
+          "tr": "Sorunuzu iletin",
+          "en": "Ask a question"
+        },
+        "ctaUrl": "iletisim",
+        "ilkAcik": true
       },
       "data": [
         {
-          "question": {
-            "tr": "Yüzme bilmiyorum, başlayabilir miyim?",
-            "en": "I cannot swim; can I start?",
-            "ar": "لا أعرف السباحة، هل يمكنني البدء؟"
-          },
-          "answer": {
-            "tr": "Evet. Başlangıç grupları sıfırdan başlar; ilk ders deneme dersidir.",
-            "en": "Yes. Beginner groups start from zero; the first lesson is a trial.",
-            "ar": "نعم. تبدأ مجموعات المبتدئين من الصفر، والحصة الأولى تجريبية."
-          },
           "soru": {
             "tr": "Yüzme bilmiyorum, başlayabilir miyim?",
             "en": "I cannot swim; can I start?",
@@ -2337,16 +2458,6 @@
           }
         },
         {
-          "question": {
-            "tr": "Yanımda neler getirmeliyim?",
-            "en": "What should I bring?",
-            "ar": "ماذا أحضر معي؟"
-          },
-          "answer": {
-            "tr": "Mayo ya da şort, bone, gözlük ve havlu; havuza girmeden önce duş alınır.",
-            "en": "Swimwear, a cap, goggles and a towel; please shower before entering the pool.",
-            "ar": "لباس سباحة وقبعة ونظارات ومنشفة؛ ويُرجى الاستحمام قبل دخول المسبح."
-          },
           "soru": {
             "tr": "Yanımda neler getirmeliyim?",
             "en": "What should I bring?",
@@ -2359,16 +2470,6 @@
           }
         },
         {
-          "question": {
-            "tr": "Sitedeki görseller ve veriler gerçek midir?",
-            "en": "Are the images and data on the site real?",
-            "ar": "هل الصور والبيانات في الموقع حقيقية؟"
-          },
-          "answer": {
-            "tr": "Hayır; bu bir kurulum örneğidir. Görseller temsilî, adlar, rakamlar ve kişiler kurgusaldır.",
-            "en": "No; this is a setup example. Images are representative and names, figures and people are fictional.",
-            "ar": "لا؛ هذا مثال تركيب. الصور تمثيلية والأسماء والأرقام والشخصيات افتراضية."
-          },
           "soru": {
             "tr": "Sitedeki görseller ve veriler gerçek midir?",
             "en": "Are the images and data on the site real?",
@@ -2381,16 +2482,6 @@
           }
         },
         {
-          "question": {
-            "tr": "Fiyatlar nasıl belirlenir?",
-            "en": "How are prices determined?",
-            "ar": "كيف تُحدَّد الأسعار؟"
-          },
-          "answer": {
-            "tr": "Grup ve haftalık ders sayısına göre belirlenir; güncel fiyat için bizimle iletişime geçin.",
-            "en": "Prices depend on the group and lessons per week; contact us for current rates.",
-            "ar": "يعتمد السعر على المجموعة وعدد الحصص أسبوعيًا؛ تواصل معنا للأسعار الحالية."
-          },
           "soru": {
             "tr": "Fiyatlar nasıl belirlenir?",
             "en": "How are prices determined?",
@@ -2404,32 +2495,27 @@
         }
       ],
       "category": "faq",
-      "description": "SSS akordeon modülü. Soru-cevap listesini tek seferde bir açık olacak şekilde akordeon düzende gösterir. Çok dilli veri, animasyonlu açılış, mobil uyum ve erişilebilirlik (aria-expanded) desteği içerir.",
+      "description": {
+        "tr": "İki sütunlu SSS: solda yapışkan başlık, açıklama ve iletişim düğmesi; sağda yerel <details>/<summary> açılır soru listesi (JS gerektirmez, birden çok soru aynı anda açık olabilir). İlk soru isteğe bağlı açık.",
+        "en": "Two-column FAQ: sticky heading, description and contact button on the left; native <details>/<summary> disclosure list on the right (no JS, several can be open). First question optionally open."
+      },
       "version": "1.0.0",
       "icon": "quiz",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "desing/data (render zamanı)"
       },
       "id": "v6w6mq",
-      "path": "faq-1",
+      "path": "faq-2",
       "local": "body",
       "index": 21
     },
     {
-      "name": {
-        "tr": "İletişim 7 — Bölünmüş panel",
-        "en": "Contact 7 — Split panel",
-        "ar": "اتصال 7 — لوحة مقسّمة"
-      },
-      "description": {
-        "tr": "Bölünmüş iletişim: koyu bilgi paneli (adres · telefon · e-posta · saat · sosyal · harita bağlantısı) + form (ad, e-posta, telefon, konu, mesaj, zorunlu KVKK onayı). Gönderim mailto: ya da WhatsApp hazır mesaj (desing.gonderim). Üç görsel varyant (desing.stil): bolunmus · kart-ustte · harita-arka (iframe arka plan, yüzen form). Üç dil, RTL, koyu mod token'larla.",
-        "en": "Split contact section: dark info panel (address · phone · e-mail · hours · social · map link) + form (name, e-mail, phone, subject, message, required privacy consent). Submission via mailto: or WhatsApp prefilled message (desing.gonderim). Three visual variants (desing.stil): bolunmus · kart-ustte · harita-arka (iframe background, floating form). Three languages, RTL, dark mode via tokens.",
-        "ar": "قسم اتصال مقسّم: لوحة معلومات داكنة (العنوان · الهاتف · البريد · ساعات العمل · التواصل الاجتماعي · رابط الخريطة) + نموذج (الاسم، البريد، الهاتف، الموضوع، الرسالة، موافقة خصوصية إلزامية). الإرسال عبر mailto: أو رسالة واتساب جاهزة. ثلاثة أنماط مرئية، ثلاث لغات، RTL، وضع داكن."
-      },
+      "name": "İletişim Asimetrik — basamaklı kart ızgarası",
+      "description": "Geniş ilk sütunda başlık, metin ve sosyal çipler; yanındaki iki sütunda kanal kartları basamaklı (çift kartlar aşağı kayık), köşede numara. Düz ızgara yerine ritimli, dergi sayfası gibi kaydırılmış kartlar; yaratıcı ve modern markalar için. Kanallar desing'den (adres · telefon · WhatsApp · e-posta · saat) + data satırları; etiketler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Kanal yoksa blok basılmaz.",
       "version": "1.0.0",
-      "icon": "contact_mail",
+      "icon": "view_quilt",
       "category": "contact",
       "tags": [
         "iletisim",
@@ -2442,15 +2528,16 @@
       ],
       "desing": {
         "max": "1200px",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "whatsapp": "903420200115",
         "stil": "bolunmus",
         "gonderim": "mailto",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "textcolor": "var(--mx-site-text, #1b1b1b)",
         "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
         "surface": "var(--mx-site-surface, #f6f6f4)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "panelbg": "color-mix(in srgb, #0f172a 82%, var(--mx-site-primary, #2563eb))",
         "paneltext": "#f1f5f9",
         "panelmuted": "color-mix(in srgb, #f1f5f9 74%, transparent)",
@@ -2482,7 +2569,6 @@
           "ar": "شارع موجة رقم 3، شين بيه، غازي عنتاب (عنوان افتراضي)"
         },
         "phone": "+90 342 020 01 15",
-        "whatsapp": "903420200115",
         "email": "dalg@dalga.example",
         "hours": {
           "tr": "Her gün 09:00 – 21:00",
@@ -2667,23 +2753,52 @@
           "en": "Hello, I am writing from your website.",
           "ar": "مرحبًا، أكتب إليكم من موقعكم الإلكتروني."
         },
-        "formAction": ""
+        "formAction": "",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "adres": "",
+        "telefon": "",
+        "eposta": "",
+        "saat": "",
+        "haritaUrl": "",
+        "haritaGomme": "",
+        "waMesaj": "",
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [],
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (kanal türü ikondan da anlaşılır: mail · call · location_on · schedule)",
+          "deger": "dil sözlüğü (görünen değer, zorunlu; eski `text`)",
+          "url": "bağlantı (boşsa e-posta/telefon/haritadan türetilir)",
+          "baslik": "dil sözlüğü (kanal etiketi)"
+        }
       },
       "id": "38ib0o",
-      "path": "contact-7",
+      "path": "iletisim-asimetrik",
       "local": "body",
       "index": 22
     },
     {
-      "name": "Tanıtım Modülü",
+      "name": "Tanıtım Kenar Şerit — kalın vurgu şeritli manşet ve madde satırı",
       "local": "body",
       "desing": {
+        "img": "otel-hero-bahce.webp",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Dalga Yüzme",
@@ -2717,8 +2832,6 @@
           "ar": "منطقة جلوس ومقاعد استلقاء بعد الحصص."
         },
         "icon3": "beach_access",
-        "img": "otel-hero-bahce.webp",
-        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "fontcolor": "var(--mx-site-text, #1b1b1b)",
         "margintop": "20",
         "marginbotton": "20",
@@ -2726,35 +2839,55 @@
           "tr": "Hakkımızda",
           "en": "About us",
           "ar": "من نحن"
-        }
+        },
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "img2": "",
+        "cta_ad": "",
+        "cta_url": "",
+        "cta2_ad": "",
+        "cta2_url": "",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
       },
       "category": "module",
-      "description": "Kurumsal tanıtım ve hakkımızda modülü. Firma tanıtımı, vizyon, misyon metinlerini görsel ile birlikte sunar. Ana sayfa şeridi ve temalar için varsayılan cok dilli metinler. İki kolonlu responsive tasarım, W2 animasyon ve icon desteği içerir. Görsel varyant desing.stil (31 Eki 2026): \"\" klasik (beyaz çerçeveli yuvarlak görsel, bugünkü görünüm) · \"yuzen-gorsel\" (dik kart görsel bandın dışına taşar, gölgeli, hafif eğik) · \"cerceve-ofset\" (kare görsel, arkasında kaymış primary renk çerçeve) · \"ikon-liste\" (yatay görsel + vizyon/misyon ikonlu madde listesi; ikon icon2/icon3). Bant zemini/yazısı bgcolor/fontcolor çifti kalır; eklenen renkler yalnız var(--mx-site-*) token.",
-      "version": "1.2.0",
-      "icon": "business",
+      "description": "Başında kalın vurgu şeridi olan tam genişlik blok: dev başlık ve iki sütuna akan metin, köşede yuvarlak görsel madalyonu; altında dikey çizgilerle ayrılmış yatay madde satırı ve düğmeler. Görsel ikincil (madalyon), tipografi ve renk şeridi baskın; manifesto/beyan tonunda, metin ağırlıklı tanıtım. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık ve metin yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "border_left",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "desing/data",
+        "alanlar": {
+          "ikon": "madde ikonu (Material Symbols)",
+          "baslik": "madde başlığı (dil sözlüğü, zorunlu)",
+          "metin": "madde metni (dil sözlüğü)",
+          "url": "madde bağlantısı"
+        }
       },
       "id": "xoogho",
-      "path": "module-1",
+      "path": "tanitim-kenar-serit",
       "data": [],
       "index": 23
     },
     {
-      "name": {
-        "tr": "Hızlı İletişim Kartları",
-        "en": "Quick Contact Cards",
-        "ar": "بطاقات الاتصال السريع"
-      },
-      "description": {
-        "tr": "3–4 hızlı eylem kartı: Ara (tel:), WhatsApp (wa.me hazır mesaj), E-posta (mailto:), Yol tarifi (harita bağlantısı). Her kart ikon + başlık + değer + eylem düğmesi; hover'da yükselir. Veri boş olan kart basılmaz; phone/email boşsa setting'den. Üç varyant (desing.stil): kartli · ikon-serit · dikey-liste. Üç dil, RTL, koyu mod token'larla.",
-        "en": "3–4 quick action cards: Call (tel:), WhatsApp (wa.me prefilled), E-mail (mailto:), Directions (map link). Each card has icon + title + value + action button; lifts on hover. Cards without data are omitted; phone/email fall back to setting. Three variants (desing.stil): kartli · ikon-serit · dikey-liste. Three languages, RTL, dark mode via tokens.",
-        "ar": "3–4 بطاقات إجراء سريع: اتصال (tel:)، واتساب (رسالة جاهزة)، بريد إلكتروني (mailto:)، الاتجاهات (رابط خريطة). كل بطاقة: أيقونة + عنوان + قيمة + زر. البطاقات بلا بيانات لا تُعرض. ثلاثة أنماط، ثلاث لغات، RTL، وضع داكن."
-      },
+      "name": "İletişim Form + Harita — form solda, harita ve kanal çipleri sağda",
+      "description": "Solda başlık, metin ve tam form (ad · e-posta · telefon · konu · mesaj); sağda uzun harita (https gömme ya da desen + yol tarifi), altında kanallar çip olarak. contact-7'nin form + harita içeriğini iki eşit sütunda verir: harita süs değil sütunun yarısı, kanallar küçük çiplerle haritanın altında. Kanallar desing'den (adres · telefon · WhatsApp · e-posta · saat) + data satırları; etiketler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Kanal yoksa blok basılmaz.",
       "version": "1.0.0",
-      "icon": "contact_phone",
+      "icon": "map",
       "category": "contact",
       "tags": [
         "iletisim",
@@ -2766,14 +2899,15 @@
       ],
       "desing": {
         "max": "1200px",
-        "stil": "ikon-serit",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "whatsapp": "903420200115",
+        "stil": "ikon-serit",
         "textcolor": "var(--mx-site-text, #1b1b1b)",
         "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
         "surface": "var(--mx-site-surface, #f6f6f4)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "radius": "8px",
         "title": {
           "tr": "Bize ulaşın",
@@ -2786,7 +2920,6 @@
           "ar": "كل يوم 09:00 – 21:00"
         },
         "phone": "+90 342 020 01 15",
-        "whatsapp": "903420200115",
         "email": "dalg@dalga.example",
         "address": {
           "tr": "Dalga Sokak No: 3, Şahinbey, Gaziantep (kurgusal adres)",
@@ -2858,24 +2991,51 @@
           "tr": "Hızlı iletişim kanalları",
           "en": "Quick contact channels",
           "ar": "قنوات الاتصال السريع"
-        }
+        },
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "adres": "",
+        "telefon": "",
+        "eposta": "",
+        "saat": "",
+        "haritaUrl": "",
+        "haritaGomme": "",
+        "waMesaj": "",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [],
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (kanal türü ikondan da anlaşılır: mail · call · location_on · schedule)",
+          "deger": "dil sözlüğü (görünen değer, zorunlu; eski `text`)",
+          "url": "bağlantı (boşsa e-posta/telefon/haritadan türetilir)",
+          "baslik": "dil sözlüğü (kanal etiketi)"
+        }
       },
       "id": "ef57at",
-      "path": "iletisim-kartlari",
+      "path": "iletisim-form-harita",
       "local": "body",
       "index": 24
     },
     {
-      "name": "Bant CTA (zengin) — CTA 3",
-      "description": "Tam genişlik iki sütunlu çağrı bandı: sol h2 + metin + 2 buton; sağ görsel/illüstrasyon ya da telefon-WhatsApp kartı (numara, saat). Arka plan: token zemin + hafif gradient katmanı + dekoratif daireler (CSS). desing.stil: gradient | gorselli (sağ sütun tam yükseklik görsel) | cerceveli-kart (içerik sayfa zemini üstünde yüzen kart). desing.sag: whatsapp | gorsel | yok. Zemin + yazı ÇİFT token (bgcolor = birincil, textcolor = birincil kontrast); WhatsApp kartı opak yüzey (cardbg/cardtext). Üç dil + RTL; koyu mod paletten.",
+      "name": "CTA Kart 2 (Ortalanmış)",
+      "description": "Ortalanmış kart görünümlü CTA (cta-1'in yatay şerit düzenine alternatif). İkon, başlık, açıklama, tek büyük buton ve alt not satırı; dönüşüm odaklı sayfa sonlarında kullanılır.",
       "version": "1.0.0",
-      "icon": "campaign",
+      "icon": "ads_click",
       "category": "cta",
       "tags": [
         "cta",
@@ -2886,73 +3046,35 @@
         "ar"
       ],
       "desing": {
-        "stil": "gradient",
-        "sag": "whatsapp",
         "max": "1200px",
         "bgcolor": "var(--mx-site-primary, #2563eb)",
         "textcolor": "var(--mx-site-primary-contrast, #ffffff)",
-        "mutedcolor": "color-mix(in srgb, var(--mx-site-primary-contrast, #ffffff) 90%, var(--mx-site-primary, #2563eb))",
-        "pagebg": "var(--mx-site-bg, #ffffff)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
-        "cardtext": "var(--mx-site-text, #1b1b1b)",
-        "cardmuted": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-surface, #ffffff))",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 14%, transparent)",
-        "radius": "8px",
         "title": {
           "tr": "Deneme dersine bekleriz",
           "en": "Come to a trial lesson",
           "ar": "نرحب بك في حصة تجريبية"
         },
-        "text": {
+        "description": {
           "tr": "Formu doldurun; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
           "en": "Fill in the form; we reply within two business days. No data is stored on this demo site.",
           "ar": "املأ النموذج ونردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
         },
-        "btn1Label": {
+        "btnText": {
           "tr": "Deneme dersi al",
           "en": "Book a trial lesson",
           "ar": "احجز حصة تجريبية"
         },
-        "btn1Url": "teklif-al",
-        "btn2Label": {
-          "tr": "Ders gruplarını gör",
-          "en": "See lesson groups",
-          "ar": "شاهد مجموعات الدروس"
+        "btnUrl": "teklif-al",
+        "titlecolor": "#1e293b",
+        "accent": "#DE6D26",
+        "icon": "rocket_launch",
+        "note": {
+          "tr": "Kredi kartı gerekmez · 5 dakikada dönüş",
+          "en": "No credit card required · Reply within 5 minutes"
         },
-        "btn2Url": "hizmetler",
-        "number": "903420200115",
-        "numberText": "+90 342 020 01 15",
-        "waLabel": {
-          "tr": "Mesaj gönder",
-          "en": "Send a message",
-          "ar": "أرسل رسالة"
-        },
-        "waTitle": {
-          "tr": "WhatsApp ile yazın",
-          "en": "Write on WhatsApp",
-          "ar": "راسلنا عبر واتساب"
-        },
-        "hours": {
-          "tr": "Her gün 09:00 – 21:00",
-          "en": "Every day 09:00 – 21:00",
-          "ar": "كل يوم 09:00 – 21:00"
-        },
-        "hoursLabel": {
-          "tr": "Çalışma saatleri",
-          "en": "Opening hours",
-          "ar": "ساعات العمل"
-        },
-        "waMessage": {
-          "tr": "Merhaba, Dalga Yüzme ile iletişime geçmek istiyorum.",
-          "en": "Hello, I would like to get in touch with Dalga Yüzme.",
-          "ar": "مرحبًا، أودّ التواصل مع Dalga Yüzme."
-        },
-        "img": "",
-        "alt": {
-          "tr": "Ekibimizle görüşme",
-          "en": "Meeting with our team",
-          "ar": "اجتماع مع فريقنا"
-        }
+        "accentText": "#ffffff"
       },
       "data": [],
       "veri": {
@@ -2961,23 +3083,15 @@
         "kaynak": "desing/data"
       },
       "id": "gw30eo",
-      "path": "cta-3",
+      "path": "cta-2",
       "local": "body",
       "index": 25
     },
     {
-      "name": {
-        "tr": "Footer 10 — Mega footer (CTA bantlı)",
-        "en": "Footer 10 — Mega footer (CTA band)",
-        "ar": "تذييل 10 — تذييل ضخم (شريط دعوة)"
-      },
-      "description": {
-        "tr": "Mega alt bilgi: üstte bülten/CTA bandı (e-posta kutusu + düğme — gönderim mailto ya da kapalı; KVKK notu), altında 5 sütun (marka + açıklama + sosyal · sayfalar (maxpages) · hizmetler · iletişim · çalışma saatleri; boş sütun basılmaz, sütun sınıfı otomatik), en altta telif + yasal bağlantılar + dil seçici + «yukarı» düğmesi. Üç varyant (desing.stil): koyu · acik · gradient-ust. Üç dil, RTL, koyu mod token'larla.",
-        "en": "Mega footer: newsletter/CTA band on top (e-mail box + button — mailto submission or disabled; privacy note), 5 columns below (brand + about + social · pages (maxpages) · services · contact · opening hours; empty columns are omitted, column class is automatic), bottom bar with copyright + legal links + language switcher + «back to top». Three variants (desing.stil): koyu · acik · gradient-ust. Three languages, RTL, dark mode via tokens.",
-        "ar": "تذييل ضخم: شريط نشرة بريدية/دعوة في الأعلى (حقل بريد + زر؛ إرسال mailto أو معطّل؛ ملاحظة خصوصية)، 5 أعمدة (العلامة + نبذة + تواصل · الصفحات · الخدمات · الاتصال · ساعات العمل)، شريط سفلي بحقوق النشر والروابط القانونية ومبدّل اللغة وزر «إلى الأعلى». ثلاثة أنماط، ثلاث لغات، RTL، وضع داكن."
-      },
+      "name": "Alt Etiket Bulutu — sayfa ve hizmetler hap etiketlerde, iletişim büyük çiplerde",
+      "description": "Sayfalar ve hizmetler yuvarlak hap etiketlerden bir bulut; iletişim (telefon, e-posta, adres) ikonlu büyük çipler; saatler satır içi rozetler; sağda bülten kutusu; en altta logo, tanıtım, sosyal, telif, yasal, dil, başa dön. Liste/sütun yerine dokunmaya hazır etiket ve çipler: mobilde büyük dokunma alanı, renkli ve hafif; genç markalar için. Sayfalar site sayfalarından, iletişim desing → site ayarı, sosyal wmSocialBar, dil seçici {{langbar}}. Metinler dil sözlüğü / lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
       "version": "1.0.0",
-      "icon": "footer",
+      "icon": "sell",
       "category": "footer",
       "tags": [
         "footer",
@@ -2987,6 +3101,13 @@
         "ar"
       ],
       "desing": {
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "rightsText": {
+          "tr": "Tüm hakları saklıdır.",
+          "en": "All rights reserved.",
+          "ar": "جميع الحقوق محفوظة."
+        },
         "stil": "koyu",
         "showlang": true,
         "maxpages": 8,
@@ -2994,8 +3115,6 @@
         "koyutext": "#f1f5f9",
         "acikbg": "var(--mx-site-surface, #f6f6f4)",
         "aciktext": "var(--mx-site-text, #1b1b1b)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "errcolor": "var(--mx-color-danger, #b42318)",
         "radius": "8px",
         "logo_maxh": "52px",
@@ -3139,25 +3258,55 @@
             "href": "yasaluyari"
           }
         ],
-        "rightsText": {
-          "tr": "Tüm hakları saklıdır.",
-          "en": "All rights reserved.",
-          "ar": "جميع الحقوق محفوظة."
-        },
         "topLabel": {
           "tr": "Yukarı çık",
           "en": "Back to top",
           "ar": "العودة إلى الأعلى"
-        }
+        },
+        "max": "1200px",
+        "bosluk": "clamp(48px, 6vw, 80px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "hakkinda": "",
+        "tel": "",
+        "eposta": "",
+        "adres": "",
+        "cta_ad": "",
+        "cta_url": "",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "logoH": "48px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [],
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "desing",
+        "alanlar": {
+          "hakkinda": "kısa tanıtım (dil sözlüğü; yoksa setting.description)",
+          "tel": "telefon (yoksa setting.phone)",
+          "eposta": "e-posta (yoksa setting.email)",
+          "adres": "adres (dil sözlüğü; yoksa setting.address)",
+          "services": "bağlantı listesi [{ name, href }] (footer-10)",
+          "hours": "çalışma saatleri [{ days, time }]",
+          "legal": "yasal bağlantılar [{ text, href }]",
+          "social": "sosyal hesaplar [{ ad, url }] (yoksa site ayarı)",
+          "rightsText": "telif satırı (yoksa @all-rights@)",
+          "nlTitle": "bülten başlığı (bülten formu yalnız başlık/metin + alıcı e-posta varken)"
+        }
       },
       "id": "nli5z5",
-      "path": "footer-10",
+      "path": "alt-etiket-bulut",
       "local": "footer",
       "index": 26
     }
