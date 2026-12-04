@@ -1504,7 +1504,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "36px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "veri": {
@@ -1663,56 +1664,66 @@
           "tr": "Daha fazla bilgi",
           "en": "Learn more"
         },
-        "linkUrl": ""
+        "linkUrl": "",
+        "stil": "serit",
+        "desen": "cizgiler"
       },
       "data": [
         {
-          "deger": "8",
+          "deger": 8,
+          "sonek": "",
+          "ikon": "groups",
           "etiket": {
             "tr": "Eğitmen",
             "en": "Instructors",
             "ar": "مدرّب"
           },
-          "not": {
+          "aciklama": {
             "tr": "Kurgusal demo değeri",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
           }
         },
         {
-          "deger": "6",
+          "deger": 6,
+          "sonek": "",
+          "ikon": "pool",
           "etiket": {
             "tr": "Kulvar",
             "en": "Lanes",
             "ar": "مسار"
           },
-          "not": {
+          "aciklama": {
             "tr": "Kurgusal demo değeri",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
           }
         },
         {
-          "deger": "24",
+          "deger": 24,
+          "sonek": "",
+          "ikon": "event_repeat",
           "etiket": {
             "tr": "Haftalık grup",
             "en": "Weekly groups",
             "ar": "مجموعة أسبوعية"
           },
-          "not": {
+          "aciklama": {
             "tr": "Kurgusal demo değeri",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
           }
         },
         {
-          "deger": "45",
+          "deger": 45,
+          "sonek": "",
+          "ikon": "timer",
           "etiket": {
             "tr": "Dakika ders süresi",
             "en": "Minutes per lesson",
             "ar": "دقيقة لكل حصة"
           },
-          "not": {
+          "aciklama": {
             "tr": "Kurgusal demo değeri",
             "en": "Fictional demo figure",
             "ar": "قيمة تجريبية"
@@ -1733,7 +1744,7 @@
       "name": "Değer Kayan Başlık — akan başlık bandı + açıklama ızgarası",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -2021,12 +2032,23 @@
         "listeLabel": {
           "tr": "Ekip üyeleri",
           "en": "Team members"
+        },
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "badge": {
+          "tr": "Eğitmenlerimiz",
+          "en": "Our instructors",
+          "ar": "مدرّبونا"
         }
       },
       "data": [
         {
-          "ad": "Deniz L.",
-          "unvan": {
+          "name": "Deniz L.",
+          "role": {
             "tr": "Baş antrenör",
             "en": "Head coach",
             "ar": "المدرب الرئيسي"
@@ -2035,11 +2057,12 @@
             "tr": "Çocuk ve yetişkin gruplarında 12 yıl.",
             "en": "12 years with kids' and adult groups.",
             "ar": "12 عامًا مع مجموعات الأطفال والكبار."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": "Uğur B.",
-          "unvan": {
+          "name": "Uğur B.",
+          "role": {
             "tr": "Havuz teknisyeni",
             "en": "Pool technician",
             "ar": "فني المسبح"
@@ -2048,11 +2071,12 @@
             "tr": "Su kalitesi ve havuz bakımında 9 yıl.",
             "en": "9 years in water quality and pool care.",
             "ar": "9 سنوات في جودة المياه وصيانة المسبح."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": "Aslı T.",
-          "unvan": {
+          "name": "Aslı T.",
+          "role": {
             "tr": "Cankurtaran",
             "en": "Lifeguard",
             "ar": "منقذة"
@@ -2061,7 +2085,8 @@
             "tr": "Havuz güvenliği ve ilk yardımda 6 yıl.",
             "en": "6 years in pool safety and first aid.",
             "ar": "6 سنوات في أمان المسبح والإسعافات الأولية."
-          }
+          },
+          "img": ""
         }
       ],
       "category": "team",
@@ -2085,8 +2110,8 @@
       "name": "Yorum Çizgili Bant — vurgu zeminde çizgiyle ayrılmış sütunlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-primary, #2563eb)",
-        "accent": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary, #2563eb)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -2442,10 +2467,31 @@
           "en": "Ask a question"
         },
         "ctaUrl": "iletisim",
-        "ilkAcik": true
+        "ilkAcik": true,
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "badge": {
+          "tr": "SSS",
+          "en": "FAQ",
+          "ar": "الأسئلة الشائعة"
+        }
       },
       "data": [
         {
+          "question": {
+            "tr": "Yüzme bilmiyorum, başlayabilir miyim?",
+            "en": "I cannot swim; can I start?",
+            "ar": "لا أعرف السباحة، هل يمكنني البدء؟"
+          },
+          "answer": {
+            "tr": "Evet. Başlangıç grupları sıfırdan başlar; ilk ders deneme dersidir.",
+            "en": "Yes. Beginner groups start from zero; the first lesson is a trial.",
+            "ar": "نعم. تبدأ مجموعات المبتدئين من الصفر، والحصة الأولى تجريبية."
+          },
           "soru": {
             "tr": "Yüzme bilmiyorum, başlayabilir miyim?",
             "en": "I cannot swim; can I start?",
@@ -2458,6 +2504,16 @@
           }
         },
         {
+          "question": {
+            "tr": "Yanımda neler getirmeliyim?",
+            "en": "What should I bring?",
+            "ar": "ماذا أحضر معي؟"
+          },
+          "answer": {
+            "tr": "Mayo ya da şort, bone, gözlük ve havlu; havuza girmeden önce duş alınır.",
+            "en": "Swimwear, a cap, goggles and a towel; please shower before entering the pool.",
+            "ar": "لباس سباحة وقبعة ونظارات ومنشفة؛ ويُرجى الاستحمام قبل دخول المسبح."
+          },
           "soru": {
             "tr": "Yanımda neler getirmeliyim?",
             "en": "What should I bring?",
@@ -2470,6 +2526,16 @@
           }
         },
         {
+          "question": {
+            "tr": "Sitedeki görseller ve veriler gerçek midir?",
+            "en": "Are the images and data on the site real?",
+            "ar": "هل الصور والبيانات في الموقع حقيقية؟"
+          },
+          "answer": {
+            "tr": "Hayır; bu bir kurulum örneğidir. Görseller temsilî, adlar, rakamlar ve kişiler kurgusaldır.",
+            "en": "No; this is a setup example. Images are representative and names, figures and people are fictional.",
+            "ar": "لا؛ هذا مثال تركيب. الصور تمثيلية والأسماء والأرقام والشخصيات افتراضية."
+          },
           "soru": {
             "tr": "Sitedeki görseller ve veriler gerçek midir?",
             "en": "Are the images and data on the site real?",
@@ -2482,6 +2548,16 @@
           }
         },
         {
+          "question": {
+            "tr": "Fiyatlar nasıl belirlenir?",
+            "en": "How are prices determined?",
+            "ar": "كيف تُحدَّد الأسعار؟"
+          },
+          "answer": {
+            "tr": "Grup ve haftalık ders sayısına göre belirlenir; güncel fiyat için bizimle iletişime geçin.",
+            "en": "Prices depend on the group and lessons per week; contact us for current rates.",
+            "ar": "يعتمد السعر على المجموعة وعدد الحصص أسبوعيًا؛ تواصل معنا للأسعار الحالية."
+          },
           "soru": {
             "tr": "Fiyatlar nasıl belirlenir?",
             "en": "How are prices determined?",
@@ -2798,7 +2874,7 @@
       "local": "body",
       "desing": {
         "img": "otel-hero-bahce.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Dalga Yüzme",
@@ -3074,7 +3150,54 @@
           "tr": "Kredi kartı gerekmez · 5 dakikada dönüş",
           "en": "No credit card required · Reply within 5 minutes"
         },
-        "accentText": "#ffffff"
+        "accentText": "#ffffff",
+        "stil": "gradient",
+        "sag": "whatsapp",
+        "radius": "8px",
+        "number": "903420200115",
+        "numberText": "+90 342 020 01 15",
+        "hours": {
+          "tr": "Her gün 09:00 – 21:00",
+          "en": "Every day 09:00 – 21:00",
+          "ar": "كل يوم 09:00 – 21:00"
+        },
+        "text": {
+          "tr": "Formu doldurun; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "Fill in the form; we reply within two business days. No data is stored on this demo site.",
+          "ar": "املأ النموذج ونردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
+        "btn1Label": {
+          "tr": "Deneme dersi al",
+          "en": "Book a trial lesson",
+          "ar": "احجز حصة تجريبية"
+        },
+        "btn1Url": "teklif-al",
+        "btn2Label": {
+          "tr": "Ders gruplarını gör",
+          "en": "See lesson groups",
+          "ar": "شاهد مجموعات الدروس"
+        },
+        "btn2Url": "hizmetler",
+        "waTitle": {
+          "tr": "WhatsApp ile yazın",
+          "en": "Write on WhatsApp",
+          "ar": "راسلنا عبر واتساب"
+        },
+        "waLabel": {
+          "tr": "Mesaj gönder",
+          "en": "Send a message",
+          "ar": "أرسل رسالة"
+        },
+        "hoursLabel": {
+          "tr": "Çalışma saatleri",
+          "en": "Opening hours",
+          "ar": "ساعات العمل"
+        },
+        "waMessage": {
+          "tr": "Merhaba, Dalga Yüzme ile iletişime geçmek istiyorum.",
+          "en": "Hello, I would like to get in touch with Dalga Yüzme.",
+          "ar": "مرحبًا، أودّ التواصل مع Dalga Yüzme."
+        }
       },
       "data": [],
       "veri": {
